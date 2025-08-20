@@ -225,6 +225,7 @@
   "inout"
   "var"
   "wire"
+  "logic"
   "reg"
   "packed"
   "signed"
